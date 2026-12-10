@@ -12,9 +12,9 @@ The project tests this rather than assuming that a permanent break occurred. Res
 
 **Beta (β)** is the regression coefficient that measures how the outcome tends to move when a predictor changes. In the baseline monthly model,
 
-`
+
 $$ GoldReturn_t = α + β × ChangeInRealYield_t + ε_t $$
-`
+
 
 `GoldReturn` is the monthly percentage/log return on gold; `ChangeInRealYield` is the monthly change in the 10-year TIPS yield, usually expressed in percentage points. A negative β means gold returns have tended to be lower in months when real yields rose. For example, β = -0.04 means a 1 percentage-point increase in the real yield is associated with about a 4% lower monthly gold return in this linear specification. This is an average association, not a guaranteed price response or a causal effect. Scaling must be stated clearly because yields may be stored as decimals or percentage points.
 
